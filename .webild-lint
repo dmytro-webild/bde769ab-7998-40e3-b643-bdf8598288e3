@@ -1,0 +1,9 @@
+src/components/Layout.tsx
+src/components/sections/about/AboutCompareLists.tsx
+src/components/sections/contact/ContactFormGlassPhoto.tsx
+src/components/sections/features/FeaturesStackedGlass.tsx
+src/components/sections/footer/FooterQuietColumns.tsx
+src/components/sections/hero/HeroBadgeCentered.tsx
+src/components/sections/pricing/PricingHairlineCards.tsx
+src/components/sections/testimonial/TestimonialLogoCarousel.tsx
+src/pages/HomePage.tsx
